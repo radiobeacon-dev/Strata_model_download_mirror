@@ -1,0 +1,13 @@
+# WorkBuddy 项目数据（本地专属，不入库）
+.workbuddy/
+
+# PyInstaller 构建中间产物
+build/
+__pycache__/
+*.pyc
+
+# 本地备份的 Strata 原始文件（第三方代码，不入库）
+strata-hfmirror-backup/
+
+# GUI exe 的 CLI 模式日志
+strata_hfmirror_cli.log
